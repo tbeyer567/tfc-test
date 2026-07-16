@@ -2,7 +2,7 @@ resource "random_string" "test" {
   length = 16
   special = true
   upper = true
-  nemeric = true
+  numeric = true
 }
 
 output "random_value" {
