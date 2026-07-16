@@ -6,5 +6,5 @@ resource "random_string" "test" {
 }
 
 output "random_value" {
-  value = readom_string.test.result
+  value = random_string.test.result
 }
