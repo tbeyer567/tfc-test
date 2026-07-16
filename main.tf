@@ -5,11 +5,11 @@ resource "random_string" "test" {
   numeric = true
 }
 
-resource "random_uuid" "test" {}
+resource "random_uuid" "random" {}
 
 output "random_value" {
   value = { 
     string = random_string.test.result
-    uuid = random_uuid.test.result
+    uuid = random_uuid.random.result
   }
 }
